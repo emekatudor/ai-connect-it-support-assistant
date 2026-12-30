@@ -62,3 +62,15 @@ TensorPass AI Connect
   |
   v
 MCP Endpoint (/api/m
+
+## Application Screenshots
+
+### Application Homepage
+
+![AI Connect IT Support Assistant Homepage](public/support-assistant-homepage.png)
+
+### AI-Powered Knowledge Search
+
+This screenshot demonstrates the assistant searching its IT support knowledge base through the MCP tool integration.
+
+![AI Connect IT Support Assistant Knowledge Search](public/support-assistant-mcp-search.png)
